@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1234",
-    "name": "Mario Olavarría Rodríguez",
+    "name": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -33,6 +33,12 @@
       },
       "2026-10": {
         "true": 7
+      },
+      "2026-11": {
+        "true": 4
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -56,16 +62,18 @@
   },
   "commissions": [
     "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
-    "Vivienda, Desarrollo Urbano y Bienes Nacionales"
+    "Trabajo y Seguridad Social",
+    "Vivienda, Desarrollo Urbano y Bienes Nacionales",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
   ],
   "attendance": {
-    "sessions_recorded": 91,
-    "present": 91,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 83,
+      "Asiste": 97,
       "No Asiste": 8
     }
   },
@@ -134,5 +142,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }

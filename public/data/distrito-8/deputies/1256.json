@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1256",
-    "name": "Tatiana Urrutia Herrera",
+    "name": "TATIANA KARINA URRUTIA HERRERA",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -30,6 +30,9 @@
       },
       "2026-10": {
         "true": 7
+      },
+      "2026-11": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -67,18 +70,19 @@
     }
   },
   "commissions": [
-    "Vivienda, Desarrollo Urbano y Bienes Nacionales",
+    "Personas Mayores y Discapacidad",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
     "Seguridad Ciudadana",
-    "De Personas Mayores y Discapacidad"
+    "Vivienda, Desarrollo Urbano y Bienes Nacionales"
   ],
   "attendance": {
-    "sessions_recorded": 91,
-    "present": 91,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 87,
+      "Asiste": 101,
       "No Asiste": 4
     }
   },
@@ -147,5 +151,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }

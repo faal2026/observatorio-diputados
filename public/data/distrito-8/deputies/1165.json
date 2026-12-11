@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1165",
-    "name": "Agustín Romero Leiva",
+    "name": "AGUSTÍN ROMERO LEIVA",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -44,17 +44,19 @@
     }
   },
   "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Hacienda",
     "Salud"
   ],
   "attendance": {
-    "sessions_recorded": 109,
-    "present": 109,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 102,
-      "No Asiste": 7
+      "Asiste": 117,
+      "No Asiste": 6
     }
   },
   "transparency": {
@@ -122,5 +124,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }

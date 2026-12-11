@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1188",
-    "name": "Marcos Barraza Gómez",
+    "name": "MARCOS PATRICIO BARRAZA GOMEZ",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -41,7 +41,8 @@
         "Aprobado": 1
       },
       "2026-06": {
-        "En trámite": 3
+        "Aprobado": 1,
+        "Rechazado": 2
       },
       "2026-07": {
         "En trámite": 2
@@ -56,8 +57,7 @@
         "Rechazado": 2
       },
       "2026-10": {
-        "Aprobado": 3,
-        "En trámite": 1
+        "Aprobado": 4
       }
     },
     "offices_by_month": {
@@ -72,13 +72,13 @@
     "Defensa Nacional"
   ],
   "attendance": {
-    "sessions_recorded": 91,
-    "present": 91,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 91
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -146,5 +146,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }

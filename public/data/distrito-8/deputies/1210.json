@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1210",
-    "name": "Gustavo Gatica Villarroel",
+    "name": "GUSTAVO ADOLFO GATICA VILLARROEL",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -41,7 +41,10 @@
         "true": 3
       },
       "2026-11": {
-        "true": 2
+        "true": 3
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -71,16 +74,17 @@
   },
   "commissions": [
     "Desarrollo Social, Superación de la Pobreza y Planificación",
-    "Medio Ambiente y Recursos Naturales"
+    "Medio Ambiente y Recursos Naturales",
+    "Ética y Transparencia"
   ],
   "attendance": {
-    "sessions_recorded": 91,
-    "present": 91,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 91
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -148,5 +152,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }

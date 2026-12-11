@@ -1,40 +1,40 @@
 {
   "district": 8,
   "year": 2026,
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00",
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00",
   "deputies_count": 8,
   "deputies": [
     {
       "id": "1165",
-      "name": "Agustín Romero Leiva"
+      "name": "AGUSTÍN ROMERO LEIVA"
     },
     {
       "id": "1190",
-      "name": "Enrique Bassaletti Riess"
+      "name": "ENRIQUE ALEJANDRO BASSALETTI RIESS"
     },
     {
       "id": "1217",
-      "name": "Pier Karlezi Hazleby"
+      "name": "PIER GIUSEPPE KARLEZI HAZLEBY"
     },
     {
       "id": "1256",
-      "name": "Tatiana Urrutia Herrera"
+      "name": "TATIANA KARINA URRUTIA HERRERA"
     },
     {
       "id": "1188",
-      "name": "Marcos Barraza Gómez"
+      "name": "MARCOS PATRICIO BARRAZA GOMEZ"
     },
     {
       "id": "1234",
-      "name": "Mario Olavarría Rodríguez"
+      "name": "MARIO ANTONIO OLAVARRÍA RODRÍGUEZ"
     },
     {
       "id": "1210",
-      "name": "Gustavo Gatica Villarroel"
+      "name": "GUSTAVO ADOLFO GATICA VILLARROEL"
     },
     {
       "id": "1200",
-      "name": "Cristian Contreras Radovic"
+      "name": "CRISTIAN ALEJANDRO CONTRERAS RADOVIC"
     }
   ],
   "activity": {
@@ -49,11 +49,12 @@
         "2026-08": 24,
         "2026-09": 24,
         "2026-10": 28,
-        "2026-11": 5
+        "2026-11": 21,
+        "2026-12": 3
       },
-      "total": 175,
-      "months_with_records": 10,
-      "average_per_deputy_per_month": 2.1875
+      "total": 194,
+      "months_with_records": 11,
+      "average_per_deputy_per_month": 2.2045454545454546
     },
     "agreements": {
       "by_month": {},
@@ -71,11 +72,11 @@
         "2026-08": 6,
         "2026-09": 16,
         "2026-10": 11,
-        "2026-11": 2
+        "2026-11": 3
       },
-      "total": 65,
+      "total": 66,
       "months_with_records": 9,
-      "average_per_deputy_per_month": 0.9027777777777778
+      "average_per_deputy_per_month": 0.9166666666666666
     },
     "offices": {
       "by_month": {
@@ -99,15 +100,7 @@
   "commissions": {
     "detail_failures": [],
     "snapshot_retrieved_at": "2026-07-21",
-    "snapshot_applied_to": [
-      "1190",
-      "1217",
-      "1256",
-      "1188",
-      "1234",
-      "1210",
-      "1200"
-    ],
+    "snapshot_applied_to": [],
     "source": "Fichas públicas vigentes de la Cámara de Diputadas y Diputados",
     "source_urls": {
       "1165": "https://www.camara.cl/diputados/detalle/comisiones.aspx?prmId=1165",

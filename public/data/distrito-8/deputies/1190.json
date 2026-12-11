@@ -1,7 +1,7 @@
 {
   "profile": {
     "id": "1190",
-    "name": "Enrique Bassaletti Riess",
+    "name": "ENRIQUE ALEJANDRO BASSALETTI RIESS",
     "district": "Distrito 8",
     "region": "Región Metropolitana de Santiago",
     "period": "2026-2030",
@@ -29,7 +29,10 @@
         "true": 3
       },
       "2026-11": {
-        "true": 2
+        "true": 5
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -42,6 +45,9 @@
       },
       "2026-07": {
         "En trámite": 1
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -49,17 +55,18 @@
     }
   },
   "commissions": [
-    "De Derechos Humanos y Pueblos Originarios",
+    "Derechos Humanos y Pueblos Originarios",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026.",
     "Seguridad Ciudadana"
   ],
   "attendance": {
-    "sessions_recorded": 91,
-    "present": 91,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 91
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -127,5 +134,5 @@
     },
     "reason": "Acceso automático temporalmente bloqueado: La fuente oficial rechazó la consulta (403) en https://www.camara.cl/transparencia/personalapoyogral.aspx"
   },
-  "retrieved_at": "2026-11-10T20:52:13.356245+00:00"
+  "retrieved_at": "2026-12-11T07:09:44.772868+00:00"
 }
