@@ -33,7 +33,7 @@
         "true": 12
       },
       "2026-11": {
-        "true": 7
+        "true": 10
       }
     },
     "agreements_by_month_and_state": {},
@@ -42,8 +42,7 @@
         "Rechazado": 1
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 3
+        "Aprobado": 4
       },
       "2026-07": {
         "En trámite": 1
@@ -60,7 +59,7 @@
         "Aprobado": 1
       },
       "2026-11": {
-        "En trámite": 2
+        "En trámite": 3
       }
     },
     "offices_by_month": {
@@ -69,16 +68,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Control migratorio de niños, niñas y adolescentes extranjeros en el marco de procedimientos de reunificación familiar",
+    "Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana",
+    "Salud",
+    "la Familia"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 104,
+    "present": 104,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 84,
-      "No Asiste": 10
+      "Asiste": 92,
+      "No Asiste": 12
     }
   },
   "transparency": {
@@ -135,5 +139,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.077048+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

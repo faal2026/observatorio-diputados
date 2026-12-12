@@ -21,22 +21,26 @@
         "true": 1
       },
       "2026-11": {
-        "true": 2
+        "true": 4
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {},
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Agricultura, Silvicultura y Desarrollo Rural",
+    "Zonas Extremas y Antártica Chilena",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 110,
+      "Asiste": 121,
       "No Asiste": 2
     }
   },
@@ -94,5 +98,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.098554+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

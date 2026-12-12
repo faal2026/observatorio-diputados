@@ -33,7 +33,7 @@
         "true": 1
       },
       "2026-11": {
-        "true": 1
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -46,9 +46,8 @@
         "Aprobado": 1
       },
       "2026-06": {
-        "En trámite": 3,
-        "Aprobado": 1,
-        "Rechazado": 1
+        "Aprobado": 2,
+        "Rechazado": 3
       },
       "2026-07": {
         "En trámite": 2
@@ -63,8 +62,7 @@
         "Rechazado": 2
       },
       "2026-10": {
-        "Aprobado": 4,
-        "En trámite": 1
+        "Aprobado": 5
       }
     },
     "offices_by_month": {
@@ -76,15 +74,25 @@
       "2026-11": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Educación",
+    "Emergencia, Desastres y Bomberos",
+    "Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026.",
+    "Vivienda, Desarrollo Urbano y Bienes Nacionales",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 111,
+      "Asiste": 122,
       "No Asiste": 1
     }
   },
@@ -142,5 +150,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.076026+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

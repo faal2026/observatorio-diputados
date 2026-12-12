@@ -22,6 +22,9 @@
       },
       "2026-10": {
         "true": 1
+      },
+      "2026-11": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -32,21 +35,28 @@
       "2026-10": {
         "En trámite": 1,
         "Aprobado": 1
+      },
+      "2026-12": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "la Familia"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 105,
+      "Asiste": 116,
       "No Asiste": 7
     }
   },
@@ -104,5 +114,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.079566+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

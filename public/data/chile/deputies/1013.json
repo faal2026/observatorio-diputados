@@ -33,7 +33,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 5
       }
     },
     "agreements_by_month_and_state": {},
@@ -42,21 +42,29 @@
         "Aprobado": 1
       },
       "2026-06": {
+        "En trámite": 1,
+        "Aprobado": 2
+      },
+      "2026-11": {
         "En trámite": 3
       }
     },
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Acusación Constitucional contra del exministro de Hacienda, señor Nicolás Grau Veloso",
+    "Cultura, Artes y Comunicaciones",
+    "Pesca, Acuicultura e Intereses Marítimos"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 111,
-      "No Asiste": 1
+      "Asiste": 121,
+      "No Asiste": 2
     }
   },
   "transparency": {
@@ -113,5 +121,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.096692+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

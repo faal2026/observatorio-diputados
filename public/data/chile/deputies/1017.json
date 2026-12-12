@@ -24,26 +24,30 @@
         "true": 1
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       }
     },
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Defensa Nacional",
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Ética y Transparencia"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 111,
+      "Asiste": 122,
       "No Asiste": 1
     }
   },
@@ -101,5 +105,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.077299+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

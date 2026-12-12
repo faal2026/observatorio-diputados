@@ -70,16 +70,19 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Recursos Hídricos y Desertificación",
+    "Salud"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 2,
-      "No Asiste": 110
+      "Asiste": 3,
+      "No Asiste": 120
     }
   },
   "transparency": {
@@ -136,5 +139,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.065359+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

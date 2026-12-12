@@ -48,11 +48,12 @@
         "2026-08": 24,
         "2026-09": 24,
         "2026-10": 28,
-        "2026-11": 7
+        "2026-11": 21,
+        "2026-12": 3
       },
-      "total": 177,
-      "months_with_records": 10,
-      "average_per_deputy_per_month": 2.2125
+      "total": 194,
+      "months_with_records": 11,
+      "average_per_deputy_per_month": 2.2045454545454546
     },
     "agreements": {
       "by_month": {},

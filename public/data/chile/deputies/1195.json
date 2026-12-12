@@ -33,7 +33,10 @@
         "true": 6
       },
       "2026-11": {
-        "true": 2
+        "true": 8
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -45,8 +48,7 @@
         "Aprobado": 3
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 2
+        "Aprobado": 3
       },
       "2026-08": {
         "En trámite": 1,
@@ -60,7 +62,7 @@
         "Aprobado": 2
       },
       "2026-11": {
-        "En trámite": 1
+        "En trámite": 2
       }
     },
     "offices_by_month": {
@@ -71,15 +73,21 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Deportes y Recreación",
+    "Desarrollo Social, Superación de la Pobreza y Planificación",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Ética y Transparencia"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 93,
+      "Asiste": 104,
       "No Asiste": 1
     }
   },
@@ -137,5 +145,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.058330+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

@@ -33,23 +33,28 @@
         "Aprobado": 1
       },
       "2026-05": {
-        "En trámite": 1
+        "Aprobado": 1
       }
     },
     "offices_by_month": {
       "2026-01": 4
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Hacienda",
+    "Recursos Hídricos y Desertificación",
+    "Régimen Interno y Administración"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 97,
-      "No Asiste": 15
+      "Asiste": 107,
+      "No Asiste": 16
     }
   },
   "transparency": {
@@ -106,5 +111,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.073524+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

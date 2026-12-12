@@ -31,12 +31,18 @@
       },
       "2026-10": {
         "true": 2
+      },
+      "2026-11": {
+        "true": 1
+      },
+      "2026-12": {
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 2
@@ -49,15 +55,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Acusación Constitucional contra del exministro de Hacienda, señor Nicolás Grau Veloso",
+    "Control migratorio de niños, niñas y adolescentes extranjeros en el marco de procedimientos de reunificación familiar",
+    "Cultura, Artes y Comunicaciones",
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 104,
+      "Asiste": 115,
       "No Asiste": 8
     }
   },
@@ -115,5 +127,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.090122+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

@@ -39,7 +39,10 @@
         "true": 6
       },
       "2026-11": {
-        "true": 3
+        "true": 8
+      },
+      "2026-12": {
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -52,7 +55,7 @@
         "Aprobado": 2
       },
       "2026-06": {
-        "En trámite": 1
+        "Rechazado": 1
       },
       "2026-08": {
         "En trámite": 1
@@ -66,15 +69,21 @@
       "2026-05": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
+    "Vivienda, Desarrollo Urbano y Bienes Nacionales",
+    "Zonas Extremas y Antártica Chilena"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -131,5 +140,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.058919+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

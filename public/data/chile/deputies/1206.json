@@ -33,7 +33,7 @@
         "true": 1
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -60,6 +60,9 @@
       },
       "2026-10": {
         "Aprobado": 2
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -71,15 +74,20 @@
       "2026-10": 3
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Mujeres y Equidad de Género",
+    "Recursos Hídricos y Desertificación",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -136,5 +144,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.081580+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

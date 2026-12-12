@@ -27,11 +27,11 @@
         "2026-08": 4,
         "2026-09": 13,
         "2026-10": 12,
-        "2026-11": 3
+        "2026-11": 14
       },
-      "total": 74,
+      "total": 85,
       "months_with_records": 9,
-      "average_per_deputy_per_month": 2.740740740740741
+      "average_per_deputy_per_month": 3.1481481481481484
     },
     "agreements": {
       "by_month": {},
@@ -42,16 +42,17 @@
     "resolutions": {
       "by_month": {
         "2026-03": 3,
-        "2026-05": 7,
+        "2026-05": 6,
         "2026-06": 3,
         "2026-07": 1,
         "2026-08": 3,
         "2026-09": 5,
-        "2026-10": 10
+        "2026-10": 10,
+        "2026-11": 4
       },
-      "total": 32,
-      "months_with_records": 7,
-      "average_per_deputy_per_month": 1.5238095238095237
+      "total": 35,
+      "months_with_records": 8,
+      "average_per_deputy_per_month": 1.4583333333333333
     },
     "offices": {
       "by_month": {

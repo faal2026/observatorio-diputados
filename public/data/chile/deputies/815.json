@@ -31,6 +31,9 @@
       },
       "2026-10": {
         "true": 9
+      },
+      "2026-11": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -56,16 +59,21 @@
       "2026-06": 9
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Educación",
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026."
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 106,
-      "No Asiste": 6
+      "Asiste": 115,
+      "No Asiste": 8
     }
   },
   "transparency": {
@@ -122,5 +130,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.088987+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

@@ -36,7 +36,7 @@
         "true": 2
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -45,11 +45,10 @@
         "Aprobado": 1
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 5
+        "Aprobado": 6
       },
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 1
@@ -63,16 +62,22 @@
     },
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Personas Mayores y Discapacidad",
+    "Recursos Hídricos y Desertificación"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 103,
-      "No Asiste": 9
+      "Asiste": 106,
+      "No Asiste": 17
     }
   },
   "transparency": {
@@ -129,5 +134,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.061296+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

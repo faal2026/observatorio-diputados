@@ -30,7 +30,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 4
       }
     },
     "agreements_by_month_and_state": {},
@@ -39,20 +39,24 @@
         "Aprobado": 1
       },
       "2026-11": {
-        "En trámite": 1
+        "En trámite": 2
       }
     },
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Mujeres y Equidad de Género",
+    "Personas Mayores y Discapacidad",
+    "la Familia"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -109,5 +113,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.058650+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

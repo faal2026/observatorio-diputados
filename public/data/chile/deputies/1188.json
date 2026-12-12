@@ -39,7 +39,8 @@
         "Aprobado": 1
       },
       "2026-06": {
-        "En trámite": 3
+        "Aprobado": 1,
+        "Rechazado": 2
       },
       "2026-07": {
         "En trámite": 2
@@ -54,8 +55,7 @@
         "Rechazado": 2
       },
       "2026-10": {
-        "Aprobado": 3,
-        "En trámite": 1
+        "Aprobado": 4
       }
     },
     "offices_by_month": {
@@ -65,15 +65,18 @@
       "2026-11": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Defensa Nacional"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -130,5 +133,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.069344+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

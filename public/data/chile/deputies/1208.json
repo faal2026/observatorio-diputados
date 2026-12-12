@@ -33,13 +33,12 @@
         "true": 1
       },
       "2026-11": {
-        "true": 1
+        "true": 4
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {
       "2026-05": {
-        "En trámite": 1,
         "Aprobado": 5
       },
       "2026-06": {
@@ -54,8 +53,8 @@
         "Aprobado": 1
       },
       "2026-10": {
-        "Aprobado": 3,
-        "En trámite": 2
+        "En trámite": 2,
+        "Aprobado": 3
       }
     },
     "offices_by_month": {
@@ -64,15 +63,23 @@
       "2026-10": 3
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Minería y Energía",
+    "Personas Mayores y Discapacidad",
+    "Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana",
+    "Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido político, procesos electorales y autorizaciones migratorias a operadores extranjeros dedicados a estrategias digitales de este tipo.",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026.",
+    "Zonas Extremas y Antártica Chilena"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 92,
+      "Asiste": 103,
       "No Asiste": 2
     }
   },
@@ -130,5 +137,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.057220+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

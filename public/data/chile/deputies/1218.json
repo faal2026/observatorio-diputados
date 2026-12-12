@@ -19,6 +19,9 @@
       },
       "2026-09": {
         "true": 3
+      },
+      "2026-11": {
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -34,15 +37,21 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Revisora de Cuentas",
+    "la Familia"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -99,5 +108,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.073781+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

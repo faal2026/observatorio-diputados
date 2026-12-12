@@ -30,7 +30,7 @@
         "true": 2
       },
       "2026-11": {
-        "true": 1
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -48,7 +48,7 @@
         "Rechazado": 1
       },
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 2
@@ -74,16 +74,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Agricultura, Silvicultura y Desarrollo Rural",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Personas Mayores y Discapacidad",
+    "Pesca, Acuicultura e Intereses Marítimos"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 108,
-      "No Asiste": 4
+      "Asiste": 118,
+      "No Asiste": 5
     }
   },
   "transparency": {
@@ -140,5 +145,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.081894+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

@@ -36,7 +36,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 4
       }
     },
     "agreements_by_month_and_state": {},
@@ -48,8 +48,7 @@
         "Aprobado": 3
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 2
+        "Aprobado": 3
       },
       "2026-08": {
         "En trámite": 2,
@@ -61,6 +60,9 @@
       },
       "2026-10": {
         "Aprobado": 2
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -71,15 +73,20 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Hacienda",
+    "Recursos Hídricos y Desertificación",
+    "Revisora de Cuentas",
+    "Salud"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 90,
+      "Asiste": 101,
       "No Asiste": 4
     }
   },
@@ -137,5 +144,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.080553+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

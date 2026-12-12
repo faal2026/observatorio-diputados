@@ -27,22 +27,26 @@
         "true": 2
       },
       "2026-11": {
-        "true": 1
+        "true": 5
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {},
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Cultura, Artes y Comunicaciones",
+    "Deportes y Recreación",
+    "Educación"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 92,
+      "Asiste": 103,
       "No Asiste": 2
     }
   },
@@ -100,5 +104,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.068571+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

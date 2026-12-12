@@ -30,7 +30,10 @@
         "true": 13
       },
       "2026-11": {
-        "true": 5
+        "true": 9
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -54,6 +57,9 @@
       "2026-10": {
         "En trámite": 1,
         "Aprobado": 2
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -63,15 +69,21 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Revisora de Cuentas",
+    "Sobre discrepancias en las cifras de producción de Codelco durante el año 2025"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 91,
+      "Asiste": 102,
       "No Asiste": 3
     }
   },
@@ -129,5 +141,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.059434+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

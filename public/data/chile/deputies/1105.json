@@ -36,7 +36,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 2
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -52,8 +52,8 @@
         "Aprobado": 1
       },
       "2026-10": {
-        "Aprobado": 2,
-        "En trámite": 1
+        "En trámite": 1,
+        "Aprobado": 2
       }
     },
     "offices_by_month": {
@@ -62,17 +62,18 @@
     }
   },
   "commissions": [
-    "Salud",
-    "Ética y Transparencia"
+    "Educación",
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024",
+    "Recursos Hídricos y Desertificación"
   ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 104,
+      "Asiste": 115,
       "No Asiste": 8
     }
   },
@@ -130,5 +131,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.096107+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

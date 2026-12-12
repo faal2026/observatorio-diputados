@@ -70,15 +70,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Acusación Constitucional en contra del ministro de Justicia y Derechos Humanos, Fernando Rabat Celis",
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Control migratorio de niños, niñas y adolescentes extranjeros en el marco de procedimientos de reunificación familiar",
+    "la Familia",
+    "Ética y Transparencia"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 106,
+      "Asiste": 117,
       "No Asiste": 6
     }
   },
@@ -136,5 +142,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.074010+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

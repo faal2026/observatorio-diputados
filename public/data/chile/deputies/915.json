@@ -27,7 +27,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -44,15 +44,20 @@
       "2026-05": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Acusación Constitucional en contra del ministro de Justicia y Derechos Humanos, Fernando Rabat Celis",
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Educación",
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 92,
+      "Asiste": 103,
       "No Asiste": 2
     }
   },
@@ -110,5 +115,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.083008+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

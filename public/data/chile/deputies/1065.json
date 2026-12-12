@@ -46,15 +46,18 @@
       "2026-06": 9
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Medio Ambiente y Recursos Naturales",
+    "Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 104,
+      "Asiste": 115,
       "No Asiste": 8
     }
   },
@@ -112,5 +115,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.071159+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

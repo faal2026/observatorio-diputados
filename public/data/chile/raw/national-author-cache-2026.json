@@ -7781,6 +7781,740 @@
         "author_ids": [],
         "authors_text": "0 1330 Iván Flores García 0 1337 Paulina Núñez Urrutia 0 1339 Gastón Saavedra Chandía 0 1344 Matías Walker Prieto 0 1518 Cristian Vial Maceratta",
         "offices": []
+      },
+      "19620": {
+        "author_ids": [
+          "1146",
+          "1150",
+          "1170",
+          "1187",
+          "1223",
+          "1254",
+          "1220",
+          "1190"
+        ],
+        "authors_text": "0 1146 JOSE CARLOS MEZA PEREIRA 0 1150 BENJAMÍN MORENO BASCUR 0 1170 LUIS SÁNCHEZ OSSA 0 1187 CARLO ARQUEROS PIZARRO 0 1223 HANS ALBERTO MAROWSKI CUEVAS 0 1254 IGNACIO URCULLÚ CLÈMENT-LUND 0 1220 LEANDRO KUNSTMANN COLLADO 0 1190 ENRIQUE BASSALETTI RIESS",
+        "offices": []
+      },
+      "19593": {
+        "author_ids": [],
+        "authors_text": "0 1215 Yasna Provoste Campillay 0 1330 Iván Flores García 0 1339 Gastón Saavedra Chandía 0 1344 Matías Walker Prieto",
+        "offices": []
+      },
+      "19585": {
+        "author_ids": [
+          "1102",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19621": {
+        "author_ids": [
+          "1228",
+          "1215",
+          "1237",
+          "1235",
+          "1205",
+          "1217",
+          "1223",
+          "1261"
+        ],
+        "authors_text": "0 1228 PAULINA MUÑOZ MINTE 0 1215 ALVARO ARTURO JOFRÉ CACERES 0 1237 FRANCISCO ORREGO GUTIÉRREZ 0 1235 JAVIER OLIVARES AVENDAÑO 0 1205 CARLOS CUADRADO PRATS 0 1217 PIER KARLEZI HAZLEBY 0 1223 HANS ALBERTO MAROWSKI CUEVAS 0 1261 DANIEL VALENZUELA SALAZAR",
+        "offices": []
+      },
+      "19618": {
+        "author_ids": [
+          "1061",
+          "1062",
+          "1177",
+          "1215",
+          "1248",
+          "1260",
+          "1227",
+          "1196",
+          "1234"
+        ],
+        "authors_text": "0 1061 ANDREA PARRA SAUTEREL 0 1062 JOANNA PÉREZ OLEA 0 1177 CAROLINA TELLO ROJAS 0 1215 ALVARO ARTURO JOFRÉ CACERES 0 1248 FELIPE ROSS CORREA 0 1260 CÉSAR VALENZUELA MAASS 0 1227 CLAUDIA MORA VEGA 0 1196 PRISCILLA CASTILLO GERLI 0 1234 MARIO OLAVARRÍA RODRÍGUEZ",
+        "offices": []
+      },
+      "19574": {
+        "author_ids": [
+          "1100",
+          "1146",
+          "1218",
+          "1190"
+        ],
+        "authors_text": "0 1100 CRISTIÁN ARAYA LERDO DE TEJADA 0 1146 JOSE CARLOS MEZA PEREIRA 0 1218 JOSÉ ANTONIO KAST ADRIASOLA 0 1190 ENRIQUE BASSALETTI RIESS",
+        "offices": []
+      },
+      "19622": {
+        "author_ids": [
+          "1243",
+          "1258",
+          "1236",
+          "1210",
+          "1255",
+          "1195",
+          "1239",
+          "1193"
+        ],
+        "authors_text": "0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1258 GUILLERMO VALDÉS CARMONA 0 1236 PAULA OLMOS CONTRERAS 0 1210 GUSTAVO GATICA VILLARROEL 0 1255 EILEEN URQUETA ROJAS 0 1195 CARLOS CARVAJAL GALLARDO 0 1239 FABIÁN OSSANDÓN BRICEÑO 0 1193 PATRICIO BRIONES MOLLER",
+        "offices": []
+      },
+      "19628": {
+        "author_ids": [],
+        "authors_text": "0 1332 María José Gatica Bertin 0 1338 Claudia Pascual Grau 0 1450 Paulina Vodanovic Rojas 0 1506 Ricardo Celis Araya 0 1513 Vlado Mirosevic Verdugo",
+        "offices": []
+      },
+      "19576": {
+        "author_ids": [
+          "1102",
+          "1243",
+          "1240",
+          "1236",
+          "1201",
+          "1230",
+          "1193",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1240 ZANDRA PARISI FERNÁNDEZ 0 1236 PAULA OLMOS CONTRERAS 0 1201 FLOR CONTRERAS VIVALLO 0 1230 ALEX NAHUELQUIN NAHUELQUIN 0 1193 PATRICIO BRIONES MOLLER 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19623": {
+        "author_ids": [
+          "1152",
+          "1215"
+        ],
+        "authors_text": "0 1152 GLORIA NAVEILLAN ARRIAGADA 0 1215 ALVARO ARTURO JOFRÉ CACERES",
+        "offices": []
+      },
+      "19578": {
+        "author_ids": [
+          "1056",
+          "1114",
+          "1128",
+          "1141",
+          "1211",
+          "1210",
+          "1260",
+          "1256",
+          "1255",
+          "1231"
+        ],
+        "authors_text": "0 1056 EMILIA NUYADO ANCAPICHÚN 0 1114 FELIX ELLIOT BUGUEÑO SOTELO 0 1128 ANA MARÍA GAZMURI VIEIRA 0 1141 LUIS MALLA VALENZUELA 0 1211 SOFÍA GONZÁLEZ CORTÉS 0 1210 GUSTAVO GATICA VILLARROEL 0 1260 CÉSAR VALENZUELA MAASS 0 1256 TATIANA KARINA URRUTIA HERRERA 0 1255 EILEEN URQUETA ROJAS 0 1231 XIMENA NARANJO PINTO",
+        "offices": []
+      },
+      "19577": {
+        "author_ids": [
+          "1061",
+          "1077",
+          "1099",
+          "1110",
+          "1175",
+          "1178",
+          "1226",
+          "1205",
+          "1264",
+          "1195"
+        ],
+        "authors_text": "0 1061 ANDREA PARRA SAUTEREL 0 1077 RAÚL SOTO MARDONES 0 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 0 1110 CARLOS BIANCHI CHELECH 0 1175 CRISTIÁN TAPIA RAMOS 0 1178 HÉCTOR ULLOA AGUILERA 0 1226 JOSÉ MONTALVA FEUERHAKE 0 1205 CARLOS CUADRADO PRATS 0 1264 FERNANDO ZAMORANO PERALTA 0 1195 CARLOS CARVAJAL GALLARDO",
+        "offices": []
+      },
+      "19616": {
+        "author_ids": [],
+        "authors_text": "0 1502 Miguel Ángel Becker Alvear",
+        "offices": []
+      },
+      "19609": {
+        "author_ids": [
+          "1102",
+          "1243",
+          "1201",
+          "1230",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1201 FLOR CONTRERAS VIVALLO 0 1230 ALEX NAHUELQUIN NAHUELQUIN 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19560": {
+        "author_ids": [
+          "1012",
+          "1087",
+          "1181",
+          "1122",
+          "1173",
+          "1178",
+          "1243",
+          "1205",
+          "1241",
+          "1234"
+        ],
+        "authors_text": "0 1012 BORIS BARRERA MORENO 0 1087 GAEL YEOMANS ARAYA 0 1181 NELSON VENEGAS SALAZAR 0 1122 LUIS ALBERTO CUELLO PEÑA Y LILLO 0 1173 DANIELA SERRANO SALAZAR 0 1178 HÉCTOR ULLOA AGUILERA 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1205 CARLOS CUADRADO PRATS 0 1241 PATRICIO PINILLA VALENCIA 0 1234 MARIO OLAVARRÍA RODRÍGUEZ",
+        "offices": []
+      },
+      "19602": {
+        "author_ids": [
+          "1116",
+          "1224",
+          "1208",
+          "1229"
+        ],
+        "authors_text": "0 1116 FELIPE CAMAÑO CÁRDENAS 0 1224 CRISTIAN MELLA ANDAUR 0 1208 JORGE DÍAZ IBARRA 0 1229 JAVIER MUÑOZ RIQUELME",
+        "offices": []
+      },
+      "19595": {
+        "author_ids": [
+          "986",
+          "1056",
+          "1222",
+          "1246",
+          "1207",
+          "1250",
+          "1241"
+        ],
+        "authors_text": "0 986 MARCELA HERNANDO PÉREZ 0 1056 EMILIA NUYADO ANCAPICHÚN 0 1222 ANDREA MACÍAS PALMA 0 1246 JOSÉ ANTONIO RIVAS VILLALOBOS 0 1207 VALENTINA CÁCERES MONSÁLVEZ 0 1250 BERNARDO SALINAS MAYA 0 1241 PATRICIO PINILLA VALENCIA",
+        "offices": []
+      },
+      "19626": {
+        "author_ids": [
+          "1102",
+          "1116",
+          "1216",
+          "1258",
+          "1244",
+          "1200",
+          "1194",
+          "1253",
+          "1225",
+          "1242"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1116 FELIPE CAMAÑO CÁRDENAS 0 1216 STEPHANIE JÉLDREZ ORTIZ 0 1258 GUILLERMO VALDÉS CARMONA 0 1244 CLAUDIA REYES LARENAS 0 1200 CRISTIAN CONTRERAS RADOVIC 0 1194 DANIEL BUSTOS LEAL 0 1253 FERNANDO UGARTE TEJEDA 0 1225 CRISTIAN MENCHACA PINOCHET 0 1242 RODRIGO RAMÍREZ PARRA",
+        "offices": []
+      },
+      "19611": {
+        "author_ids": [],
+        "authors_text": "0 911 Carlos Ignacio Kuschel Silva 0 1222 Francisco Huenchumilla Jaramillo 0 1327 Luciano Cruz-Coke Carvallo 0 1516 Renzo Trisotti Martínez 0 1517 Ignacio Urrutia Bonilla",
+        "offices": []
+      },
+      "19575": {
+        "author_ids": [
+          "1061",
+          "1077",
+          "1099",
+          "1110",
+          "1175",
+          "1178",
+          "1226",
+          "1205",
+          "1264",
+          "1195"
+        ],
+        "authors_text": "0 1061 ANDREA PARRA SAUTEREL 0 1077 RAÚL SOTO MARDONES 0 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 0 1110 CARLOS BIANCHI CHELECH 0 1175 CRISTIÁN TAPIA RAMOS 0 1178 HÉCTOR ULLOA AGUILERA 0 1226 JOSÉ MONTALVA FEUERHAKE 0 1205 CARLOS CUADRADO PRATS 0 1264 FERNANDO ZAMORANO PERALTA 0 1195 CARLOS CARVAJAL GALLARDO",
+        "offices": []
+      },
+      "19587": {
+        "author_ids": [
+          "1082",
+          "1119",
+          "1228",
+          "1215",
+          "1221",
+          "1218",
+          "1261",
+          "1203"
+        ],
+        "authors_text": "0 1082 CRISTÓBAL URRUTICOECHEA RÍOS 0 1119 SARA CONCHA SMITH 0 1228 PAULINA MUÑOZ MINTE 0 1215 ALVARO ARTURO JOFRÉ CACERES 0 1221 BENJAMÍN LORCA INZUNZA 0 1218 JOSÉ ANTONIO KAST ADRIASOLA 0 1261 DANIEL VALENZUELA SALAZAR 0 1203 SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+        "offices": []
+      },
+      "19617": {
+        "author_ids": [
+          "1015",
+          "1075",
+          "1122",
+          "1176",
+          "1104",
+          "1259",
+          "1189",
+          "1263",
+          "1201"
+        ],
+        "authors_text": "0 1015 JORGE BRITO HASBÚN 0 1075 DIEGO SCHALPER SEPÚLVEDA 0 1122 LUIS ALBERTO CUELLO PEÑA Y LILLO 0 1176 HOTUITI TEAO DRAGO 0 1104 CHIARA BARCHIESI CHÁVEZ 0 1259 JUAN MARCELO VALENZUELA HENRIQUEZ 0 1189 JAIME BASSA MERCADO 0 1263 SEBASTIÁN NICOLÁS ZAMORA SOTO 0 1201 FLOR CONTRERAS VIVALLO",
+        "offices": []
+      },
+      "19565": {
+        "author_ids": [],
+        "authors_text": "0 911 Carlos Ignacio Kuschel Silva 0 1117 Iván Moreira Barros 0 1329 Fidel Espinoza Sandoval 0 1339 Gastón Saavedra Chandía 0 1503 Miguel Ángel Calisto Águila",
+        "offices": []
+      },
+      "19588": {
+        "author_ids": [
+          "915",
+          "1119",
+          "1228",
+          "1233",
+          "1261",
+          "1191",
+          "1203"
+        ],
+        "authors_text": "0 915 Germán Verdugo Soto 0 1119 SARA CONCHA SMITH 0 1228 PAULINA MUÑOZ MINTE 0 1233 RICARDO NEUMANN BERTÍN 0 1261 DANIEL VALENZUELA SALAZAR 0 1191 VALENTINA BECERRA PEÑA 0 1203 SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+        "offices": []
+      },
+      "19594": {
+        "author_ids": [
+          "986",
+          "1074",
+          "1013",
+          "1141",
+          "1182"
+        ],
+        "authors_text": "0 986 MARCELA HERNANDO PÉREZ 0 1074 MARISELA SANTIBÁÑEZ NOVOA 0 1013 ALEJANDRO BERNALES MALDONADO 0 1141 LUIS MALLA VALENZUELA 0 1182 SEBASTIÁN VIDELA CASTILLO",
+        "offices": []
+      },
+      "19592": {
+        "author_ids": [
+          "1258",
+          "1247",
+          "1200",
+          "1261"
+        ],
+        "authors_text": "0 1258 GUILLERMO VALDÉS CARMONA 0 1247 JAVIERA VALENTINA RODRÍGUEZ PASCUAL 0 1200 CRISTIAN CONTRERAS RADOVIC 0 1261 DANIEL VALENZUELA SALAZAR",
+        "offices": []
+      },
+      "19597": {
+        "author_ids": [
+          "1075",
+          "1102",
+          "1108",
+          "1132",
+          "1228",
+          "1219",
+          "1242"
+        ],
+        "authors_text": "0 1075 DIEGO SCHALPER SEPÚLVEDA 0 1102 ROBERTO ARROYO MUÑOZ 0 1108 JUAN CARLOS BELTRAN SILVA 0 1132 JORGE GUZMÁN ZEPEDA 0 1228 PAULINA MUÑOZ MINTE 0 1219 TOMÁS KAST SOMMERHOFF 0 1242 RODRIGO RAMÍREZ PARRA",
+        "offices": []
+      },
+      "19614": {
+        "author_ids": [],
+        "authors_text": "0 911 Carlos Ignacio Kuschel Silva 0 1334 Alejandro Kusanovic Glusevic 0 1503 Miguel Ángel Calisto Águila 0 1508 Camila Flores Oporto 0 1511 Enrique Lee Flores",
+        "offices": []
+      },
+      "19598": {
+        "author_ids": [
+          "1102",
+          "1258",
+          "1240",
+          "1235",
+          "1230",
+          "1193",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1258 GUILLERMO VALDÉS CARMONA 0 1240 ZANDRA PARISI FERNÁNDEZ 0 1235 JAVIER OLIVARES AVENDAÑO 0 1230 ALEX NAHUELQUIN NAHUELQUIN 0 1193 PATRICIO BRIONES MOLLER 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19571": {
+        "author_ids": [
+          "803",
+          "1105",
+          "1099",
+          "1116",
+          "1141",
+          "1175",
+          "1178",
+          "1208"
+        ],
+        "authors_text": "0 803 RENÉ ALINCO BUSTOS 0 1105 HECTOR ALEJANDRO BARRÍA ÁNGULO 0 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 0 1116 FELIPE CAMAÑO CÁRDENAS 0 1141 LUIS MALLA VALENZUELA 0 1175 CRISTIÁN TAPIA RAMOS 0 1178 HÉCTOR ULLOA AGUILERA 0 1208 JORGE DÍAZ IBARRA",
+        "offices": []
+      },
+      "19573": {
+        "author_ids": [
+          "1215",
+          "1235",
+          "1227",
+          "1230",
+          "1261",
+          "1193"
+        ],
+        "authors_text": "0 1215 ALVARO ARTURO JOFRÉ CACERES 0 1235 JAVIER OLIVARES AVENDAÑO 0 1227 CLAUDIA MORA VEGA 0 1230 ALEX NAHUELQUIN NAHUELQUIN 0 1261 DANIEL VALENZUELA SALAZAR 0 1193 PATRICIO BRIONES MOLLER",
+        "offices": []
+      },
+      "19572": {
+        "author_ids": [
+          "1193"
+        ],
+        "authors_text": "0 1193 PATRICIO BRIONES MOLLER",
+        "offices": []
+      },
+      "19562": {
+        "author_ids": [
+          "1025",
+          "1157",
+          "1104",
+          "1216",
+          "1228",
+          "1247",
+          "1244",
+          "1198",
+          "1227",
+          "1191"
+        ],
+        "authors_text": "0 1025 CATALINA DEL REAL MIHOVILOVIC 0 1157 MARLENE PÉREZ CARTES 0 1104 CHIARA BARCHIESI CHÁVEZ 0 1216 STEPHANIE JÉLDREZ ORTIZ 0 1228 PAULINA MUÑOZ MINTE 0 1247 JAVIERA VALENTINA RODRÍGUEZ PASCUAL 0 1244 CLAUDIA REYES LARENAS 0 1198 PAZ CHARPENTIER RAJCEVICH 0 1227 CLAUDIA MORA VEGA 0 1191 VALENTINA BECERRA PEÑA",
+        "offices": []
+      },
+      "19630": {
+        "author_ids": [],
+        "authors_text": "0 1329 Fidel Espinoza Sandoval 0 1503 Miguel Ángel Calisto Águila 0 1505 Rodolfo Carter Fernández 0 1509 Diego Ibáñez Cotroneo",
+        "offices": []
+      },
+      "19563": {
+        "author_ids": [
+          "1074",
+          "1013",
+          "1177",
+          "1114",
+          "1117",
+          "1131",
+          "1222",
+          "1258",
+          "1195",
+          "1239"
+        ],
+        "authors_text": "0 1074 MARISELA SANTIBÁÑEZ NOVOA 0 1013 ALEJANDRO BERNALES MALDONADO 0 1177 CAROLINA TELLO ROJAS 0 1114 FELIX ELLIOT BUGUEÑO SOTELO 0 1117 IRENE NATHALIE CASTILLO ROJAS 0 1131 MAURO GONZÁLEZ VILLARROEL 0 1222 ANDREA MACÍAS PALMA 0 1258 GUILLERMO VALDÉS CARMONA 0 1195 CARLOS CARVAJAL GALLARDO 0 1239 FABIÁN OSSANDÓN BRICEÑO",
+        "offices": []
+      },
+      "19568": {
+        "author_ids": [
+          "986",
+          "1013",
+          "1141",
+          "1182"
+        ],
+        "authors_text": "0 986 MARCELA HERNANDO PÉREZ 0 1013 ALEJANDRO BERNALES MALDONADO 0 1141 LUIS MALLA VALENZUELA 0 1182 SEBASTIÁN VIDELA CASTILLO",
+        "offices": []
+      },
+      "19586": {
+        "author_ids": [
+          "1200",
+          "1261"
+        ],
+        "authors_text": "0 1200 CRISTIAN CONTRERAS RADOVIC 0 1261 DANIEL VALENZUELA SALAZAR",
+        "offices": []
+      },
+      "19615": {
+        "author_ids": [],
+        "authors_text": "0 1337 Paulina Núñez Urrutia 0 1341 Alejandra Sepúlveda Orbenes 0 1344 Matías Walker Prieto 0 1450 Paulina Vodanovic Rojas 0 1503 Miguel Ángel Calisto Águila",
+        "offices": []
+      },
+      "19579": {
+        "author_ids": [
+          "986",
+          "1013",
+          "1141",
+          "1182",
+          "1239"
+        ],
+        "authors_text": "0 986 MARCELA HERNANDO PÉREZ 0 1013 ALEJANDRO BERNALES MALDONADO 0 1141 LUIS MALLA VALENZUELA 0 1182 SEBASTIÁN VIDELA CASTILLO 0 1239 FABIÁN OSSANDÓN BRICEÑO",
+        "offices": []
+      },
+      "19601": {
+        "author_ids": [
+          "1258",
+          "1200"
+        ],
+        "authors_text": "0 1258 GUILLERMO VALDÉS CARMONA 0 1200 CRISTIAN CONTRERAS RADOVIC",
+        "offices": []
+      },
+      "19599": {
+        "author_ids": [
+          "1087",
+          "1116",
+          "1122",
+          "1178",
+          "1224",
+          "1243",
+          "1241"
+        ],
+        "authors_text": "0 1087 GAEL YEOMANS ARAYA 0 1116 FELIPE CAMAÑO CÁRDENAS 0 1122 LUIS ALBERTO CUELLO PEÑA Y LILLO 0 1178 HÉCTOR ULLOA AGUILERA 0 1224 CRISTIAN MELLA ANDAUR 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1241 PATRICIO PINILLA VALENCIA",
+        "offices": []
+      },
+      "19619": {
+        "author_ids": [
+          "986",
+          "1059",
+          "1062",
+          "1177",
+          "1132",
+          "1259",
+          "1235"
+        ],
+        "authors_text": "0 986 MARCELA HERNANDO PÉREZ 0 1059 XIMENA OSSANDÓN IRARRÁZABAL 0 1062 JOANNA PÉREZ OLEA 0 1177 CAROLINA TELLO ROJAS 0 1132 JORGE GUZMÁN ZEPEDA 0 1259 JUAN MARCELO VALENZUELA HENRIQUEZ 0 1235 JAVIER OLIVARES AVENDAÑO",
+        "offices": []
+      },
+      "19583": {
+        "author_ids": [],
+        "authors_text": "0 1325 Fabiola Campillai Rojas",
+        "offices": []
+      },
+      "19613": {
+        "author_ids": [],
+        "authors_text": "0 1320 Loreto Carvajal Ambiado 0 1334 Alejandro Kusanovic Glusevic 0 1342 Enrique Van Rysselberghe Herrera 0 1344 Matías Walker Prieto 0 1503 Miguel Ángel Calisto Águila",
+        "offices": []
+      },
+      "19561": {
+        "author_ids": [
+          "1102",
+          "1243",
+          "1219",
+          "1201",
+          "1239",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1219 TOMÁS KAST SOMMERHOFF 0 1201 FLOR CONTRERAS VIVALLO 0 1239 FABIÁN OSSANDÓN BRICEÑO 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19603": {
+        "author_ids": [
+          "872",
+          "803",
+          "986",
+          "1240",
+          "1226",
+          "1237",
+          "1229"
+        ],
+        "authors_text": "0 872 JAIME MULET MARTÍNEZ 0 803 RENÉ ALINCO BUSTOS 0 986 MARCELA HERNANDO PÉREZ 0 1240 ZANDRA PARISI FERNÁNDEZ 0 1226 JOSÉ MONTALVA FEUERHAKE 0 1237 FRANCISCO ORREGO GUTIÉRREZ 0 1229 JAVIER MUÑOZ RIQUELME",
+        "offices": []
+      },
+      "19582": {
+        "author_ids": [
+          "1102",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19604": {
+        "author_ids": [
+          "1044",
+          "1181",
+          "1175",
+          "1238",
+          "1205",
+          "1251",
+          "1249",
+          "1234",
+          "1213"
+        ],
+        "authors_text": "0 1044 RAÚL LEIVA CARVAJAL 0 1181 NELSON VENEGAS SALAZAR 0 1175 CRISTIÁN TAPIA RAMOS 0 1238 ÁLVARO ORTIZ VERA 0 1205 CARLOS CUADRADO PRATS 0 1251 MACARENA SANTELICES CAÑAS 0 1249 OMAR SABAT GUZMÁN 0 1234 MARIO OLAVARRÍA RODRÍGUEZ 0 1213 IRACÍ HASSLER JACOB",
+        "offices": []
+      },
+      "19580": {
+        "author_ids": [
+          "1061",
+          "1077",
+          "1099",
+          "1110",
+          "1175",
+          "1178",
+          "1226",
+          "1205",
+          "1264",
+          "1195"
+        ],
+        "authors_text": "0 1061 ANDREA PARRA SAUTEREL 0 1077 RAÚL SOTO MARDONES 0 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 0 1110 CARLOS BIANCHI CHELECH 0 1175 CRISTIÁN TAPIA RAMOS 0 1178 HÉCTOR ULLOA AGUILERA 0 1226 JOSÉ MONTALVA FEUERHAKE 0 1205 CARLOS CUADRADO PRATS 0 1264 FERNANDO ZAMORANO PERALTA 0 1195 CARLOS CARVAJAL GALLARDO",
+        "offices": []
+      },
+      "19581": {
+        "author_ids": [
+          "1102",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19606": {
+        "author_ids": [
+          "1239"
+        ],
+        "authors_text": "0 1239 FABIÁN OSSANDÓN BRICEÑO",
+        "offices": []
+      },
+      "19607": {
+        "author_ids": [
+          "1061",
+          "1180",
+          "1177",
+          "1243",
+          "1211",
+          "1206",
+          "1227",
+          "1196",
+          "1195",
+          "1213"
+        ],
+        "authors_text": "0 1061 ANDREA PARRA SAUTEREL 0 1180 CONSUELO VELOSO ÁVILA 0 1177 CAROLINA TELLO ROJAS 0 1243 TAMARA RAMÍREZ RAMÍREZ 0 1211 SOFÍA GONZÁLEZ CORTÉS 0 1206 CAROLINA CUCUMIDES CALDERÓN 0 1227 CLAUDIA MORA VEGA 0 1196 PRISCILLA CASTILLO GERLI 0 1195 CARLOS CARVAJAL GALLARDO 0 1213 IRACÍ HASSLER JACOB",
+        "offices": []
+      },
+      "19596": {
+        "author_ids": [
+          "1017",
+          "1062",
+          "1102",
+          "1235",
+          "1227",
+          "1212",
+          "1201",
+          "1223",
+          "1261",
+          "1193"
+        ],
+        "authors_text": "0 1017 ÁLVARO CARTER FERNÁNDEZ 0 1062 JOANNA PÉREZ OLEA 0 1102 ROBERTO ARROYO MUÑOZ 0 1235 JAVIER OLIVARES AVENDAÑO 0 1227 CLAUDIA MORA VEGA 0 1212 ERICH GROHS MARÍN 0 1201 FLOR CONTRERAS VIVALLO 0 1223 HANS ALBERTO MAROWSKI CUEVAS 0 1261 DANIEL VALENZUELA SALAZAR 0 1193 PATRICIO BRIONES MOLLER",
+        "offices": []
+      },
+      "19605": {
+        "author_ids": [
+          "1102",
+          "1192"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ 0 1192 LILIAN BETANCURT DELGADO",
+        "offices": []
+      },
+      "19570": {
+        "author_ids": [
+          "1228",
+          "1235",
+          "1227",
+          "1212",
+          "1201",
+          "1230",
+          "1261"
+        ],
+        "authors_text": "0 1228 PAULINA MUÑOZ MINTE 0 1235 JAVIER OLIVARES AVENDAÑO 0 1227 CLAUDIA MORA VEGA 0 1212 ERICH GROHS MARÍN 0 1201 FLOR CONTRERAS VIVALLO 0 1230 ALEX NAHUELQUIN NAHUELQUIN 0 1261 DANIEL VALENZUELA SALAZAR",
+        "offices": []
+      },
+      "19567": {
+        "author_ids": [
+          "1140",
+          "1157",
+          "1174",
+          "1183",
+          "1199",
+          "1251",
+          "1249",
+          "1231",
+          "1234",
+          "1257"
+        ],
+        "authors_text": "0 1140 DANIEL LILAYU VIVANCO 0 1157 MARLENE PÉREZ CARTES 0 1174 MARCO ANTONIO SULANTAY OLIVARES 0 1183 FLOR WEISSE NOVOA 0 1199 JAIME COLOMA ÁLAMOS 0 1251 MACARENA SANTELICES CAÑAS 0 1249 OMAR SABAT GUZMÁN 0 1231 XIMENA NARANJO PINTO 0 1234 MARIO OLAVARRÍA RODRÍGUEZ 0 1257 ALEJANDRA VALDEBENITO TORRES",
+        "offices": []
+      },
+      "19608": {
+        "author_ids": [
+          "815",
+          "1143",
+          "1140",
+          "1157",
+          "1166",
+          "1183",
+          "1202",
+          "1199",
+          "1249",
+          "1231"
+        ],
+        "authors_text": "0 815 SERGIO BOBADILLA MUÑOZ 0 1143 CRISTÓBAL MARTÍNEZ RAMÍREZ 0 1140 DANIEL LILAYU VIVANCO 0 1157 MARLENE PÉREZ CARTES 0 1166 NATALIA ANGELICA ROMERO TALGUIA 0 1183 FLOR WEISSE NOVOA 0 1202 EDUARDO CRETTON REBOLLEDO 0 1199 JAIME COLOMA ÁLAMOS 0 1249 OMAR SABAT GUZMÁN 0 1231 XIMENA NARANJO PINTO",
+        "offices": []
+      },
+      "19624": {
+        "author_ids": [
+          "1228",
+          "1235",
+          "1227",
+          "1263",
+          "1253"
+        ],
+        "authors_text": "0 1228 PAULINA MUÑOZ MINTE 0 1235 JAVIER OLIVARES AVENDAÑO 0 1227 CLAUDIA MORA VEGA 0 1263 SEBASTIÁN NICOLÁS ZAMORA SOTO 0 1253 FERNANDO UGARTE TEJEDA",
+        "offices": []
+      },
+      "19566": {
+        "author_ids": [],
+        "authors_text": "0 1115 Alfonso De Urresti Longton 0 1320 Loreto Carvajal Ambiado 0 1326 Juan Luis Castro González 0 1500 Danisa Astudillo Peiretti 0 1507 Daniella Cicardini Milla",
+        "offices": []
+      },
+      "19612": {
+        "author_ids": [],
+        "authors_text": "0 1224 Ximena Ordenes Neira 0 1329 Fidel Espinoza Sandoval 0 1337 Paulina Núñez Urrutia 0 1450 Paulina Vodanovic Rojas 0 1505 Rodolfo Carter Fernández",
+        "offices": []
+      },
+      "19625": {
+        "author_ids": [
+          "915",
+          "1228",
+          "1215",
+          "1235",
+          "1217",
+          "1223"
+        ],
+        "authors_text": "0 915 Germán Verdugo Soto 0 1228 PAULINA MUÑOZ MINTE 0 1215 ALVARO ARTURO JOFRÉ CACERES 0 1235 JAVIER OLIVARES AVENDAÑO 0 1217 PIER KARLEZI HAZLEBY 0 1223 HANS ALBERTO MAROWSKI CUEVAS",
+        "offices": []
+      },
+      "19589": {
+        "author_ids": [
+          "1102"
+        ],
+        "authors_text": "0 1102 ROBERTO ARROYO MUÑOZ",
+        "offices": []
+      },
+      "19590": {
+        "author_ids": [
+          "1133",
+          "1104",
+          "1187",
+          "1245",
+          "1263",
+          "1254",
+          "1190"
+        ],
+        "authors_text": "0 1133 JUAN IRARRÁZAVAL ROSSEL 0 1104 CHIARA BARCHIESI CHÁVEZ 0 1187 CARLO ARQUEROS PIZARRO 0 1245 ALEJANDRO RIQUELME DUCCI 0 1263 SEBASTIÁN NICOLÁS ZAMORA SOTO 0 1254 IGNACIO URCULLÚ CLÈMENT-LUND 0 1190 ENRIQUE BASSALETTI RIESS",
+        "offices": []
+      },
+      "19627": {
+        "author_ids": [
+          "1073",
+          "1141",
+          "1173",
+          "1175",
+          "1182",
+          "1236",
+          "1208",
+          "1195"
+        ],
+        "authors_text": "0 1073 JUAN SANTANA CASTILLO 0 1141 LUIS MALLA VALENZUELA 0 1173 DANIELA SERRANO SALAZAR 0 1175 CRISTIÁN TAPIA RAMOS 0 1182 SEBASTIÁN VIDELA CASTILLO 0 1236 PAULA OLMOS CONTRERAS 0 1208 JORGE DÍAZ IBARRA 0 1195 CARLOS CARVAJAL GALLARDO",
+        "offices": []
+      },
+      "19629": {
+        "author_ids": [],
+        "authors_text": "0 1224 Ximena Ordenes Neira 0 1331 Sergio Gahona Salazar 0 1337 Paulina Núñez Urrutia 0 1504 Karol Cariola Oliva 0 1506 Ricardo Celis Araya",
+        "offices": []
+      },
+      "19591": {
+        "author_ids": [
+          "1044",
+          "1181",
+          "1175",
+          "1205",
+          "1251",
+          "1229",
+          "1196",
+          "1234",
+          "1213"
+        ],
+        "authors_text": "0 1044 RAÚL LEIVA CARVAJAL 0 1181 NELSON VENEGAS SALAZAR 0 1175 CRISTIÁN TAPIA RAMOS 0 1205 CARLOS CUADRADO PRATS 0 1251 MACARENA SANTELICES CAÑAS 0 1229 JAVIER MUÑOZ RIQUELME 0 1196 PRISCILLA CASTILLO GERLI 0 1234 MARIO OLAVARRÍA RODRÍGUEZ 0 1213 IRACÍ HASSLER JACOB",
+        "offices": []
+      },
+      "19631": {
+        "author_ids": [],
+        "authors_text": "0 1325 Fabiola Campillai Rojas",
+        "offices": []
       }
     },
     "agreements": {},
@@ -11981,6 +12715,145 @@
           "1228"
         ],
         "authors_text": "2 1217 Pier Karlezi Hazleby 1 1223 Hans Marowski Cuevas 3 1228 Paulina Muñoz Minte",
+        "offices": []
+      },
+      "9133": {
+        "author_ids": [
+          "1013",
+          "1141",
+          "986",
+          "1182"
+        ],
+        "authors_text": "5 1013 ALEJANDRO BERNALES MALDONADO 4 1141 LUIS MALLA VALENZUELA 1 986 MARCELA HERNANDO PÉREZ 10 1182 SEBASTIÁN VIDELA CASTILLO",
+        "offices": []
+      },
+      "9137": {
+        "author_ids": [
+          "1116"
+        ],
+        "authors_text": "1 1116 FELIPE CAMAÑO CÁRDENAS",
+        "offices": []
+      },
+      "9142": {
+        "author_ids": [
+          "1104",
+          "1170",
+          "1247",
+          "1191",
+          "1248",
+          "1133",
+          "1198",
+          "1220",
+          "1244",
+          "1245"
+        ],
+        "authors_text": "7 1104 CHIARA BARCHIESI CHÁVEZ 6 1170 LUIS SÁNCHEZ OSSA 2 1247 JAVIERA VALENTINA RODRÍGUEZ PASCUAL 8 1191 VALENTINA BECERRA PEÑA 4 1248 FELIPE ROSS CORREA 10 1133 JUAN IRARRÁZAVAL ROSSEL 9 1198 PAZ CHARPENTIER RAJCEVICH 1 1220 LEANDRO KUNSTMANN COLLADO 5 1244 CLAUDIA REYES LARENAS 3 1245 ALEJANDRO RIQUELME DUCCI",
+        "offices": []
+      },
+      "9138": {
+        "author_ids": [
+          "1104",
+          "1146",
+          "1247",
+          "1025",
+          "1191",
+          "1253",
+          "1203",
+          "1150",
+          "1198",
+          "1216"
+        ],
+        "authors_text": "2 1104 CHIARA BARCHIESI CHÁVEZ 1 1146 JOSE CARLOS MEZA PEREIRA 9 1247 JAVIERA VALENTINA RODRÍGUEZ PASCUAL 6 1025 CATALINA DEL REAL MIHOVILOVIC 3 1191 VALENTINA BECERRA PEÑA 10 1253 FERNANDO UGARTE TEJEDA 5 1203 SEBASTIÁN CRISTOFFANINI JARAQUEMADA 8 1150 BENJAMÍN MORENO BASCUR 4 1198 PAZ CHARPENTIER RAJCEVICH 7 1216 STEPHANIE JÉLDREZ ORTIZ",
+        "offices": []
+      },
+      "9135": {
+        "author_ids": [
+          "1205",
+          "1077",
+          "1264",
+          "1061",
+          "1226",
+          "1178",
+          "1110",
+          "1195",
+          "1099",
+          "1175"
+        ],
+        "authors_text": "1 1205 CARLOS CUADRADO PRATS 3 1077 RAÚL SOTO MARDONES 7 1264 FERNANDO ZAMORANO PERALTA 2 1061 ANDREA PARRA SAUTEREL 5 1226 JOSÉ MONTALVA FEUERHAKE 4 1178 HÉCTOR ULLOA AGUILERA 8 1110 CARLOS BIANCHI CHELECH 6 1195 CARLOS CARVAJAL GALLARDO 9 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 10 1175 CRISTIÁN TAPIA RAMOS",
+        "offices": []
+      },
+      "9143": {
+        "author_ids": [
+          "1177"
+        ],
+        "authors_text": "1 1177 CAROLINA TELLO ROJAS",
+        "offices": []
+      },
+      "9136": {
+        "author_ids": [
+          "1176",
+          "1251",
+          "1199",
+          "1166",
+          "1233",
+          "1202",
+          "1249",
+          "1140",
+          "1257",
+          "1231"
+        ],
+        "authors_text": "2 1176 HOTUITI TEAO DRAGO 7 1251 MACARENA SANTELICES CAÑAS 4 1199 JAIME COLOMA ÁLAMOS 6 1166 NATALIA ANGELICA ROMERO TALGUIA 3 1233 RICARDO NEUMANN BERTÍN 10 1202 EDUARDO CRETTON REBOLLEDO 1 1249 OMAR SABAT GUZMÁN 9 1140 DANIEL LILAYU VIVANCO 5 1257 ALEJANDRA VALDEBENITO TORRES 8 1231 XIMENA NARANJO PINTO",
+        "offices": []
+      },
+      "9140": {
+        "author_ids": [
+          "1013",
+          "1141",
+          "1099",
+          "986",
+          "1239",
+          "1182"
+        ],
+        "authors_text": "4 1013 ALEJANDRO BERNALES MALDONADO 3 1141 LUIS MALLA VALENZUELA 7 1099 JAIME RAFAEL RICARDO ARAYA GUERRERO 1 986 MARCELA HERNANDO PÉREZ 6 1239 FABIÁN OSSANDÓN BRICEÑO 2 1182 SEBASTIÁN VIDELA CASTILLO",
+        "offices": []
+      },
+      "9139": {
+        "author_ids": [
+          "1250"
+        ],
+        "authors_text": "1 1250 BERNARDO SALINAS MAYA",
+        "offices": []
+      },
+      "9141": {
+        "author_ids": [
+          "1142",
+          "1260",
+          "1206",
+          "1204",
+          "1246",
+          "1038",
+          "1222",
+          "1073"
+        ],
+        "authors_text": "7 1142 DANIEL MANOUCHEHRI LOBOS 1 1260 CÉSAR VALENZUELA MAASS 3 1206 CAROLINA CUCUMIDES CALDERÓN 2 1204 FRANCISCO CRISÓSTOMO LLANOS 5 1246 JOSÉ ANTONIO RIVAS VILLALOBOS 8 1038 MARCOS ILABACA CERDA 6 1222 ANDREA MACÍAS PALMA 4 1073 JUAN SANTANA CASTILLO",
+        "offices": []
+      },
+      "9134": {
+        "author_ids": [
+          "1189"
+        ],
+        "authors_text": "1 1189 JAIME BASSA MERCADO",
+        "offices": []
+      },
+      "9132": {
+        "author_ids": [
+          "1240",
+          "1128",
+          "1013",
+          "1141",
+          "986"
+        ],
+        "authors_text": "9 1240 ZANDRA PARISI FERNÁNDEZ 3 1128 ANA MARÍA GAZMURI VIEIRA 5 1013 ALEJANDRO BERNALES MALDONADO 4 1141 LUIS MALLA VALENZUELA 1 986 MARCELA HERNANDO PÉREZ",
         "offices": []
       }
     }

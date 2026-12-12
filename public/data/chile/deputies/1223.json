@@ -30,7 +30,10 @@
         "true": 2
       },
       "2026-11": {
-        "true": 2
+        "true": 5
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -43,11 +46,11 @@
         "Aprobado": 1
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 2
+        "Aprobado": 3
       },
       "2026-06": {
-        "En trámite": 2
+        "Aprobado": 1,
+        "Rechazado": 1
       },
       "2026-08": {
         "En trámite": 2
@@ -65,16 +68,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Defensa Nacional",
+    "Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+    "Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido político, procesos electorales y autorizaciones migratorias a operadores extranjeros dedicados a estrategias digitales de este tipo.",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026."
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 92,
-      "No Asiste": 2
+      "Asiste": 102,
+      "No Asiste": 3
     }
   },
   "transparency": {
@@ -131,5 +139,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.072921+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

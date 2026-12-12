@@ -27,7 +27,7 @@
         "true": 1
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -37,19 +37,28 @@
       },
       "2026-10": {
         "En trámite": 1
+      },
+      "2026-12": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {}
   },
-  "commissions": [],
+  "commissions": [
+    "Cultura, Artes y Comunicaciones",
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Relativa a determinados actos del gobierno, destinados a la contención, prevención y control de actos y hechos de violencia que tuvieron lugar entre el 18 de octubre de 2019 y el 11 de marzo de 2026."
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 90,
+      "Asiste": 101,
       "No Asiste": 4
     }
   },
@@ -107,5 +116,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.098796+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

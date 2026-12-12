@@ -31,6 +31,9 @@
       },
       "2026-10": {
         "true": 3
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -40,13 +43,13 @@
         "Aprobado": 17
       },
       "2026-05": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-06": {
         "En trámite": 1
       },
       "2026-11": {
-        "En trámite": 1
+        "En trámite": 2
       }
     },
     "offices_by_month": {
@@ -55,16 +58,21 @@
       "2026-06": 9
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Deportes y Recreación",
+    "Derechos Humanos y Pueblos Originarios",
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido político, procesos electorales y autorizaciones migratorias a operadores extranjeros dedicados a estrategias digitales de este tipo."
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 101,
-      "No Asiste": 11
+      "Asiste": 111,
+      "No Asiste": 12
     }
   },
   "transparency": {
@@ -121,5 +129,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.066411+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

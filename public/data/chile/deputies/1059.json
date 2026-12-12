@@ -34,6 +34,9 @@
       },
       "2026-10": {
         "true": 6
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -46,7 +49,7 @@
         "Aprobado": 3
       },
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 1
@@ -69,16 +72,22 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Derechos Humanos y Pueblos Originarios",
+    "Régimen Interno y Administración",
+    "Trabajo y Seguridad Social",
+    "la Familia"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 111,
-      "No Asiste": 1
+      "Asiste": 121,
+      "No Asiste": 2
     }
   },
   "transparency": {
@@ -135,5 +144,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.076788+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

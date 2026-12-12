@@ -36,7 +36,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 5
       }
     },
     "agreements_by_month_and_state": {},
@@ -48,15 +48,18 @@
         "Aprobado": 5
       },
       "2026-05": {
-        "En trámite": 13,
-        "Aprobado": 2,
+        "En trámite": 8,
+        "Retirado": 1,
+        "Aprobado": 6,
         "Inadmisible": 1
       },
       "2026-06": {
-        "En trámite": 6
+        "En trámite": 4,
+        "Retirado": 1,
+        "Aprobado": 1
       },
       "2026-07": {
-        "En trámite": 1
+        "Retirado": 1
       },
       "2026-08": {
         "Aprobado": 1
@@ -65,8 +68,11 @@
         "Aprobado": 2
       },
       "2026-10": {
-        "Aprobado": 2,
-        "En trámite": 2
+        "En trámite": 2,
+        "Aprobado": 2
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -76,15 +82,19 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Mujeres y Equidad de Género",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Régimen Interno y Administración"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 98,
+      "Asiste": 109,
       "No Asiste": 14
     }
   },
@@ -142,5 +152,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.086412+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

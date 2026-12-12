@@ -22,12 +22,15 @@
       },
       "2026-10": {
         "true": 1
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
     "resolutions_by_month_and_state": {
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-09": {
         "Aprobado": 1
@@ -37,6 +40,9 @@
       },
       "2026-11": {
         "En trámite": 1
+      },
+      "2026-12": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -44,16 +50,22 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Acusación Constitucional contra del exministro de Hacienda, señor Nicolás Grau Veloso",
+    "Constitución, Legislación, Justicia y Reglamento",
+    "Defensa Nacional",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 111,
-      "No Asiste": 1
+      "Asiste": 120,
+      "No Asiste": 3
     }
   },
   "transparency": {
@@ -110,5 +122,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.067852+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

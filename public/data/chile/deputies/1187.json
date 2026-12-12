@@ -25,6 +25,12 @@
       },
       "2026-10": {
         "true": 1
+      },
+      "2026-11": {
+        "true": 1
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -40,15 +46,21 @@
       "2026-05": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Emergencia, Desastres y Bomberos",
+    "Minería y Energía",
+    "Sobre discrepancias en las cifras de producción de Codelco durante el año 2025",
+    "Trabajo y Seguridad Social",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -105,5 +117,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.059184+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

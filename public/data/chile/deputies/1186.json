@@ -56,15 +56,21 @@
       "2026-07": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Cultura, Artes y Comunicaciones",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Salud"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 103,
+      "No Asiste": 2
     }
   },
   "transparency": {
@@ -121,5 +127,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.079003+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

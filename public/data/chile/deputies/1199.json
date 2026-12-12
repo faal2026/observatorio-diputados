@@ -28,6 +28,9 @@
       },
       "2026-10": {
         "true": 3
+      },
+      "2026-11": {
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -39,22 +42,27 @@
         "Aprobado": 1
       },
       "2026-11": {
-        "En trámite": 1
+        "En trámite": 2
       }
     },
     "offices_by_month": {
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización",
+    "Hacienda",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
+    "Seguridad Ciudadana"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -111,5 +119,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.079335+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

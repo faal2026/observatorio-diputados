@@ -30,7 +30,7 @@
         "true": 8
       },
       "2026-11": {
-        "true": 2
+        "true": 10
       }
     },
     "agreements_by_month_and_state": {},
@@ -64,16 +64,20 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Cultura, Artes y Comunicaciones",
+    "Salud",
+    "Vivienda, Desarrollo Urbano y Bienes Nacionales"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 52,
-      "No Asiste": 42
+      "Asiste": 60,
+      "No Asiste": 45
     }
   },
   "transparency": {
@@ -130,5 +134,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.090376+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

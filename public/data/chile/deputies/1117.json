@@ -39,7 +39,7 @@
         "true": 2
       },
       "2026-11": {
-        "true": 3
+        "true": 5
       }
     },
     "agreements_by_month_and_state": {},
@@ -74,16 +74,21 @@
       "2026-09": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Recursos Hídricos y Desertificación",
+    "Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido político, procesos electorales y autorizaciones migratorias a operadores extranjeros dedicados a estrategias digitales de este tipo."
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 85,
-      "No Asiste": 27
+      "Asiste": 95,
+      "No Asiste": 28
     }
   },
   "transparency": {
@@ -140,5 +145,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.063808+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

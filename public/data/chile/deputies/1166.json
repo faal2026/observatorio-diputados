@@ -33,7 +33,7 @@
         "true": 2
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -44,6 +44,9 @@
       },
       "2026-10": {
         "Aprobado": 1
+      },
+      "2026-11": {
+        "En trámite": 1
       }
     },
     "offices_by_month": {
@@ -52,15 +55,22 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Agricultura, Silvicultura y Desarrollo Rural",
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Control migratorio de niños, niñas y adolescentes extranjeros en el marco de procedimientos de reunificación familiar",
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Sobre discrepancias en las cifras de producción de Codelco durante el año 2025",
+    "Ética y Transparencia"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 112
+      "Asiste": 123
     }
   },
   "transparency": {
@@ -117,5 +127,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.080831+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

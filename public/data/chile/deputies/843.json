@@ -40,8 +40,7 @@
         "Aprobado": 1
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 1
+        "Aprobado": 2
       },
       "2026-06": {
         "En trámite": 1
@@ -63,15 +62,19 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Obras Públicas, Transportes y Telecomunicaciones",
+    "Recursos Hídricos y Desertificación",
+    "Revisora de Cuentas"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 90,
+      "Asiste": 101,
       "No Asiste": 4
     }
   },
@@ -129,5 +132,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.095236+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

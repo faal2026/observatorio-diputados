@@ -33,7 +33,7 @@
         "true": 2
       },
       "2026-11": {
-        "true": 1
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -59,15 +59,19 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
+    "Seguridad Ciudadana"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 103,
+      "Asiste": 114,
       "No Asiste": 9
     }
   },
@@ -125,5 +129,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.097796+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

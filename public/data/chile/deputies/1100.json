@@ -30,7 +30,7 @@
         "true": 3
       },
       "2026-11": {
-        "true": 2
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -41,7 +41,7 @@
         "Rechazado": 1
       },
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 1
@@ -62,16 +62,21 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Mujeres y Equidad de Género",
+    "Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana",
+    "Relativa a determinados actos del Gobierno en materia de seguridad pública y prevención del delito durante la gestión de la ex Ministra de Seguridad Pública",
+    "Seguridad Ciudadana"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 99,
-      "No Asiste": 13
+      "Asiste": 107,
+      "No Asiste": 16
     }
   },
   "transparency": {
@@ -128,5 +133,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.075257+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

@@ -68,16 +68,20 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Desarrollo Social, Superación de la Pobreza y Planificación",
+    "Emergencia, Desastres y Bomberos",
+    "Relaciones Exteriores, Asuntos Interparlamentarios e Integración Latinoamericana"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 50,
-      "No Asiste": 62
+      "Asiste": 51,
+      "No Asiste": 72
     }
   },
   "transparency": {
@@ -134,5 +138,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.092085+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

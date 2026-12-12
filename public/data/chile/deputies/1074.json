@@ -36,7 +36,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 3
       }
     },
     "agreements_by_month_and_state": {},
@@ -45,7 +45,7 @@
         "Aprobado": 2
       },
       "2026-05": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-07": {
         "En trámite": 5
@@ -66,16 +66,21 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Deportes y Recreación",
+    "Emergencia, Desastres y Bomberos",
+    "Pesca, Acuicultura e Intereses Marítimos",
+    "Régimen Interno y Administración"
+  ],
   "attendance": {
-    "sessions_recorded": 108,
-    "present": 108,
+    "sessions_recorded": 119,
+    "present": 119,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 78,
-      "No Asiste": 30
+      "Asiste": 87,
+      "No Asiste": 32
     }
   },
   "transparency": {
@@ -132,5 +137,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.079813+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

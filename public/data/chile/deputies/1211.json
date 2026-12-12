@@ -25,6 +25,9 @@
       },
       "2026-10": {
         "true": 4
+      },
+      "2026-11": {
+        "true": 2
       }
     },
     "agreements_by_month_and_state": {},
@@ -52,15 +55,21 @@
       "2026-09": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Agricultura, Silvicultura y Desarrollo Rural",
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Control del Sistema de Inteligencia del Estado",
+    "Control migratorio de niños, niñas y adolescentes extranjeros en el marco de procedimientos de reunificación familiar",
+    "Personas Mayores y Discapacidad"
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 86,
+      "Asiste": 97,
       "No Asiste": 8
     }
   },
@@ -118,5 +127,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.065910+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

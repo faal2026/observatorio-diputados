@@ -32,11 +32,11 @@
         "2026-08": 13,
         "2026-09": 16,
         "2026-10": 16,
-        "2026-11": 8
+        "2026-11": 21
       },
-      "total": 98,
+      "total": 111,
       "months_with_records": 10,
-      "average_per_deputy_per_month": 2.45
+      "average_per_deputy_per_month": 2.775
     },
     "agreements": {
       "by_month": {},
@@ -54,11 +54,12 @@
         "2026-07": 1,
         "2026-08": 6,
         "2026-09": 5,
-        "2026-10": 6
+        "2026-10": 6,
+        "2026-11": 1
       },
-      "total": 52,
-      "months_with_records": 9,
-      "average_per_deputy_per_month": 1.4444444444444444
+      "total": 53,
+      "months_with_records": 10,
+      "average_per_deputy_per_month": 1.325
     },
     "offices": {
       "by_month": {

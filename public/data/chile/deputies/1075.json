@@ -28,6 +28,12 @@
       },
       "2026-10": {
         "true": 3
+      },
+      "2026-11": {
+        "true": 1
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -37,11 +43,10 @@
         "Aprobado": 3
       },
       "2026-05": {
-        "En trámite": 1,
-        "Aprobado": 1
+        "Aprobado": 2
       },
       "2026-06": {
-        "En trámite": 1
+        "Aprobado": 1
       },
       "2026-08": {
         "Aprobado": 1
@@ -62,15 +67,20 @@
       "2026-10": 3
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Defensa Nacional",
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+    "Hacienda"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 102,
+      "Asiste": 113,
       "No Asiste": 10
     }
   },
@@ -128,5 +138,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.075502+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

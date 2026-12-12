@@ -33,7 +33,10 @@
         "true": 11
       },
       "2026-11": {
-        "true": 4
+        "true": 9
+      },
+      "2026-12": {
+        "true": 1
       }
     },
     "agreements_by_month_and_state": {},
@@ -42,8 +45,7 @@
         "Rechazado": 1
       },
       "2026-05": {
-        "En trámite": 3,
-        "Aprobado": 2
+        "Aprobado": 5
       },
       "2026-06": {
         "En trámite": 2
@@ -72,15 +74,21 @@
       "2026-10": 2
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Deportes y Recreación",
+    "Economía, Fomento; Micro, Pequeña y Mediana Empresa; Protección de los Consumidores y Turismo",
+    "Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
+    "Relativa a desinformación, manipulación algorítmica de plataformas digitales y RRSS, y herramientas de IA, desde 2020 en adelante, en la difusión de contenido político, procesos electorales y autorizaciones migratorias a operadores extranjeros dedicados a estrategias digitales de este tipo."
+  ],
   "attendance": {
-    "sessions_recorded": 94,
-    "present": 94,
+    "sessions_recorded": 105,
+    "present": 105,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 94
+      "Asiste": 105
     }
   },
   "transparency": {
@@ -137,5 +145,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.088125+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

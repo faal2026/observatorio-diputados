@@ -81,15 +81,22 @@
       "2026-10": 4
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Educación",
+    "Emergencia, Desastres y Bomberos",
+    "Irregularidades en el mercado de vales y tarjetas de alimentación y vestuario por presunta colusión",
+    "Irregularidades en entrega de raciones por JUNAEB durante el periodo 2019-2024",
+    "Mujeres y Equidad de Género",
+    "fiscalizar los actos del Gobierno en relación con las inversiones de las AFP y las pérdidas de rentabilidad de los fondos de pensiones, entre 2018 y 2026"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
-      "Asiste": 110,
+      "Asiste": 121,
       "No Asiste": 2
     }
   },
@@ -147,5 +154,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.072141+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }

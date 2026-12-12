@@ -36,7 +36,7 @@
         "true": 4
       },
       "2026-11": {
-        "true": 1
+        "true": 4
       }
     },
     "agreements_by_month_and_state": {},
@@ -63,16 +63,20 @@
       "2026-10": 1
     }
   },
-  "commissions": [],
+  "commissions": [
+    "Concesión de autopistas y determinación de peaje y tag",
+    "Desarrollo Social, Superación de la Pobreza y Planificación",
+    "Obras Públicas, Transportes y Telecomunicaciones"
+  ],
   "attendance": {
-    "sessions_recorded": 112,
-    "present": 112,
+    "sessions_recorded": 123,
+    "present": 123,
     "not_present": 0,
     "unclassified": 0,
     "percentage": 100.0,
     "by_type": {
       "Asiste": 86,
-      "No Asiste": 26
+      "No Asiste": 37
     }
   },
   "transparency": {
@@ -129,5 +133,5 @@
       "reason": "La serie nacional comparable aún no ha sido publicada en una fuente automatizable."
     }
   },
-  "retrieved_at": "2026-11-12T22:40:22.087845+00:00"
+  "retrieved_at": "2026-12-12T08:23:37.038087+00:00"
 }
